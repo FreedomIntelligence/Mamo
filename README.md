@@ -64,6 +64,7 @@ Replace the ~/Projects with the directionary for Mamo
       "Type": first_order_equation/.../easy_lp/complex_lp
   }
   ```
+  - **Complex_LP Errata (`v1.0.1`)**: We preserve the original `mamo_complex_lp.jsonl` (`v1.0`) unchanged for reproducing previously published results, and provide `data/optimization/Complex_LP/mamo_complex_lp_v1.0.1.jsonl` containing **38 independently verified fixes** (34 TSP subtour corrections addressing [Issue #3](https://github.com/FreedomIntelligence/Mamo/issues/3) plus 4 verified non-TSP reference-answer fixes). For new evaluations, we recommend using `mamo_complex_lp_v1.0.1.jsonl` and reviewing [`data/optimization/Complex_LP/ERRATA.md`](data/optimization/Complex_LP/ERRATA.md) for the list of known incomplete/ambiguous items. Note that scores across `v1.0` and `v1.0.1` are not directly comparable.
   ### Running Benchmark
 
   To run the benchmark(for close source model calling API), follow these steps:
@@ -190,3 +191,7 @@ If you use this work, please cite it as follows:
       primaryClass={cs.AI}
 }
 ```
+
+## Acknowledgements
+
+We thank the community for helping audit and improve benchmark quality in Mamo, especially the reporter of [Issue #3](https://github.com/FreedomIntelligence/Mamo/issues/3) and the authors of [SIRL](https://github.com/Cardinal-Operations/SIRL) (*Yitian Chen, Jingfan Xia, Siyu Shao, Dongdong Ge, Yinyu Ye. "Solver-Informed RL: Grounding Large Language Models for Authentic Optimization Modeling", arXiv:2505.11792*) for their verified reference-answer fixes on `Complex_LP`, as well as related community auditing efforts including OptiMind, Step-Opt, LLM4OR, and Consensus-OR.
